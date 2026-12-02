@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bright Coffee & Eatery</title>
+<meta name="description" content="Bright Coffee & Eatery – kopi pilihan, momen terbaik.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a href="#home" class="brand" aria-label="Bright Coffee & Eatery">
+    <span class="logo-mark" role="img" aria-label="Logo Bright"></span>
+    
+    <img src="assets/logo_color.png" alt="Bright Coffee & Eatery" class="brand-logo">
+  </a>
+  <button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false"><span></span><span></span></button>
+  <nav class="links" id="links">
+    <a href="#home" class="active">Home</a>
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<!-- HOME -->
+<section id="home" class="hero">
+  <div class="hero-inner">
+    <h1>Bright<br>Coffee & Eatery</h1>
+    <p>Ruang untuk menikmati kopi pilihan, hidangan istimewa, dan momen sederhana yang terasa lebih bermakna.</p>
+    <p class="hero-sub">Buka setiap hari, pukul 09.00–24.00 WIB</p>
+    <div class="hero-cta">
+      <a href="#menu" class="btn btn-solid">Lihat menu</a>
+      <a href="#contact" class="btn btn-ghost">Cari lokasi</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <div class="wrap about-grid">
+    <div class="about-text">
+      <h2>Tempat santai yang selalu terang</h2>
+      <p>Bright Coffee & Eatery buka pada 03 Februari 2023. Tepatnya di jalan Kesehatan No 2, Samping Gg.Sultan Pontianak, Pemilik Bright Coffee & Eatery yaitu Rabuansyah.</p>
+      <p>Hadirnya Bright karena seorang pecinta coffee dan makanan yang ingin membuka usaha sendiri melalui keterampilan dan kerja kerasnya untuk menjadi pengusaha yang 
+        mampu menyediakan tempat untuk menciptakan momen yang tidak terlupakan di setiap kunjungannya.</p>
+    </div>
+    <div class="gallery" aria-label="Video dan foto pelanggan">
+      <!-- Video: taruh file di assets/video-customer.mp4 -->
+      <!-- <figure class="slot slot-video"> 
+        <span class="slot-hint">Video pelanggan<br><small>assets/video-customer.mp4</small></span>
+        <video controls preload="metadata" playsinline src="assets/video-customer.mp4" onerror="this.style.display='none'"></video>
+      </figure>-->
+      <!-- Foto: taruh file di assets/customer-1.jpg dst. -->
+      <figure class="slot"><span class="slot-hint">Foto pelanggan 1<br><small>assets/customer-1.jpg</small></span><img src="assets/cus1.jpeg" alt="Pelanggan Bright" onerror="this.style.display='none'"></figure>
+      <figure class="slot"><span class="slot-hint">Foto pelanggan 2<br><small>assets/customer-2.jpg</small></span><img src="assets/cus2.jpeg" alt="Pelanggan Bright" onerror="this.style.display='none'"></figure>
+      <figure class="slot"><span class="slot-hint">Foto pelanggan 3<br><small>assets/customer-3.jpg</small></span><img src="assets/cus3.jpeg" alt="Pelanggan Bright" onerror="this.style.display='none'"></figure>
+      <figure class="slot"><span class="slot-hint">Foto pelanggan 4<br><small>assets/customer-4.jpg</small></span><img src="assets/cus4.jpeg" alt="Pelanggan Bright" onerror="this.style.display='none'"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section id="menu" class="section section-tint">
+  <div class="wrap">
+    <h2>Menu kami</h2>
+    <div class="tabs" role="tablist" id="tabs">
+      <button role="tab" data-cat="bestseller" class="on">Best Seller</button>
+      <button role="tab" data-cat="minuman">Minuman</button>
+      <button role="tab" data-cat="snack">Snack</button>
+      <button role="tab" data-cat="makanan">Makanan</button>
+    </div>
+    <div class="cards" id="cards" role="tabpanel"></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <div class="wrap contact-grid">
+    <div>
+      <h2>Kirim ulasan</h2>
+      <p class="lead">Ceritakan pengalamanmu di Bright. Ulasan akan dikirim langsung ke email kami.</p>
+      <form id="reviewForm" novalidate>
+        <label>Nama<input type="text" name="nama" required autocomplete="name"></label>
+        <label>Penilaian
+          <select name="bintang">
+            <option>★★★★★ (5)</option><option>★★★★☆ (4)</option><option>★★★☆☆ (3)</option><option>★★☆☆☆ (2)</option><option>★☆☆☆☆ (1)</option>
+          </select>
+        </label>
+        <label>Ulasan<textarea name="ulasan" rows="5" required></textarea></label>
+        <button type="submit" class="btn btn-solid">Kirim ulasan</button>
+        <p class="form-msg" id="formMsg" role="status"></p>
+      </form>
+    </div>
+    <div class="map">
+      <iframe title="Lokasi Bright Coffee n Eatery" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://maps.google.com/maps?q=Bright%20Coffee%20n%20Eatery%20Pontianak&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <span>© <span>2023</span> Bright Coffee & Eatery</span>
+  <div class="social">
+    <a href="mailto:brigneatery@gmail.com" aria-label="Email">
+      <svg viewBox="0 0 24 24" fill="currentColor">
+        <path d="M20 4H4C2.9 4 2 4.9 2 6v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/>
+      </svg>
+    </a>
+    <a href="https://www.instagram.com/bright.coffeeneatery/" target="_blank"rel="noopener" aria-label="Instagram">
+      <svg viewBox="0 0 24 24" fill="currentColor">
+        <path d="M7 2C4.24 2 2 4.24 2 7v10c0 2.76 2.24 5 5 5h10c2.76 0 5-2.24 5-5V7c0-2.76-2.24-5-5-5H7zm10 2a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3h10zm-5 3a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 2a3 3 0 1 1 0 6 3 3 0 0 1 0-6zm5.5-3a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/>
+      </svg>
+    </a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
